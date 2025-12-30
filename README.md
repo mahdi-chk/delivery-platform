@@ -149,7 +149,7 @@ git clone https://github.com/mahdi-chk/delivery-platform-config.git
 
 * **ElMahdi Chakouch**
 * **Younes Sadoq**
-* **Hamza Benaghmouch**
+* **Yahya Benmadane**
 
 ---
 
