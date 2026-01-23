@@ -11,8 +11,6 @@ Le projet utilise les concepts clés de **Spring Boot** et **Spring Cloud** :
 * Configuration centralisée
 * Communication entre microservices
 
-Ce projet est idéal pour un **TP académique**, un **PFE**, ou pour apprendre les **microservices Java**.
-
 ---
 
 ## 🧱 Architecture Globale
@@ -148,8 +146,6 @@ git clone https://github.com/mahdi-chk/delivery-platform-config.git
 ## 👨‍💻 Auteur
 
 * **ElMahdi Chakouch**
-* **Younes Sadoq**
-* **Yahya Benmadane**
 
 ---
 
